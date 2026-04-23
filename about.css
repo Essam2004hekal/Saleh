@@ -1,0 +1,278 @@
+/* :root {
+  --main-blue: #0e3a6d;
+  --gold: #f2a900;
+  --light: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+} */
+
+.about-describe {
+    line-height: 40px;
+    padding-top: 50px;
+}
+
+/* ================= قيم الشركة ================= */
+
+.company-values {
+  position: relative;
+  background: var(--primary) url(./img/value-img.jpg) center/contain no-repeat;
+  color: white;
+  padding: 80px 0;
+  overflow: hidden; 
+}
+
+.company-values::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(5, 15, 27, 0.7); 
+  z-index: 1;
+}
+
+.company-values .container {
+  position: relative;
+  z-index: 2;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.values-left h2 {
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.values-left ul {
+  list-style: circle;
+  padding: 0;
+}
+
+.values-left li {
+  margin-bottom: 10px;
+}
+
+.values-right h3 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+/* ================= العملاء ================= */
+
+.clients {
+  background: #fff;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.section-title {
+  color: var(--primary);
+  margin-bottom: 60px;
+}
+
+.clients-logos {
+  display: flex;
+  gap: 60px;
+  justify-content: center; 
+  flex-wrap: wrap;
+}
+
+.client {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.client:hover {
+  border-color: var(--gold);
+  transform: translateY(-6px);
+}
+
+.client img {
+  height: 100px;      
+  width: auto;
+  object-fit: contain;
+    margin: 20px 0;
+}
+
+/* ================= السلامة ================= */
+
+.safety {
+  background: #F5F5F7;
+  padding: 80px 0;
+}
+
+.safety-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.safety-text h2 {
+  color: var(--main-blue);
+  margin-bottom: 30px;
+}
+
+.safety-tags {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.safety-tags span {
+  background: var(--main-blue);
+  color: var(--primary);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 20px;
+  position: relative;
+  padding-inline-end: 22px;
+}
+.safety-tags span::after {
+  content: "←";
+  position: absolute;
+  inset-inline-end: -11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--accent);
+  font-size: 19px;
+}
+
+.safety-tags span:last-child::after {
+  display: none;
+}
+
+.safety-image {
+  position: relative;
+  height: 260px;
+  background: linear-gradient(135deg, #0e3a6d, #1f5aa6);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* صورة الـ PNG */
+.safety-image::before {
+   content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+  width: 90%;
+  height: 120%;
+  background-image: url("./img/safety.png");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: contain;
+  filter: brightness(0.9);
+  z-index: 2;
+}
+@media (max-width: 768px) {
+  .safety-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .safety-image {
+    height: 220px;
+  }
+}
+
+/* ================= مجلس الإدارة ================= */
+
+/* العنوان في النص */
+.section-divider {
+  position: relative;
+  text-align: center;
+  color: var(--main-blue);
+  margin: 60px 0 70px;
+  font-weight: 700;
+}
+
+/* الخطين */
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 35%;
+  height: 2px;
+  background: linear-gradient(to left, transparent, var(--accent));
+}
+
+/* الخط اليمين */
+.section-divider::before {
+  right: 0;
+}
+
+/* الخط الشمال */
+.section-divider::after {
+  left: 0;
+  background: linear-gradient(to right, transparent, var(--accent));
+}
+
+
+.board {
+  padding-bottom: 80px;
+  text-align: center;
+}
+
+.board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.member {
+  padding: 25px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.member:hover {
+  transform: translateY(-6px);
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ddd, #bbb);
+  margin: auto auto 15px;
+}
+
+.board .info {
+  color: grey;
+  padding-top: 40px;
+  line-height: 3;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 768px) {
+  .values-grid,
+  .safety-grid,
+  .board-grid {
+    grid-template-columns: 1fr;
+  }
+}

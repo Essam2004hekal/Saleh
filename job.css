@@ -1,0 +1,87 @@
+.landing {
+    /* position: relative; */
+    background-image: url(./img/join-us.jpg);
+    /* background-size: cover;
+    background-position: center center;
+    transition: background-image 0.8s ease-in-out; */
+}
+
+.career-info {
+  background: #f5f5f5;
+  padding: 80px 0;
+  text-align: right;
+}
+
+.section-title {
+  color: var(--main-blue);
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.sub-title {
+  color: var(--main-blue);
+  font-size: 26px;
+  margin: 30px 0 15px;
+}
+
+.career-info p {
+  color: #555;
+  line-height: 1.9;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+
+.job-form {
+  background: #eee;
+  padding: 80px 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-grid input,
+.form-grid textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+  outline: none;
+}
+
+.form-grid textarea {
+  grid-column: span 2;
+  height: 120px;
+}
+
+.file-upload {
+  grid-column: span 2;
+}
+
+.file-upload label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.file-upload small {
+  display: block;
+  color: #777;
+  margin-top: 5px;
+}
+
+.submit-btn {
+  margin-top: #fff;
+  color: var(--main-blue);
+  padding: 12px 40px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: var(--gold);
+}

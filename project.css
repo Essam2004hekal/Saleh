@@ -1,0 +1,114 @@
+
+.projects{
+padding:80px 0;
+background:#f7f7f7;
+}
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.project-card{
+background:#fff;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+}
+
+/* الصورة */
+
+.project-img{
+position:relative;
+height:220px;
+overflow:hidden;
+}
+
+.project-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* overlay */
+
+.project-overlay{
+position:absolute;
+inset:0;
+background:rgba(14,58,109,.9);
+color:#fff;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+opacity:0;
+transition:.4s;
+}
+
+.project-card:hover .project-overlay{
+opacity:1;
+}
+
+/* info */
+
+.project-info{
+padding:20px;
+}
+
+.project-info h3{
+color:var(--main-blue);
+margin-bottom:10px;
+}
+
+.project-info p{
+font-size:14px;
+color:#666;
+line-height:1.6;
+}
+
+/* responsive */
+
+@media(max-width:992px){
+
+.projects-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.projects-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+
+/* اخفاء الكاردات */
+.project-card.hidden {
+    display: none;
+}
+
+/* زرار */
+.project-card {
+  transition: 0.4s;
+}
+
+.project-card.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.project-card:not(.hidden) {
+  opacity: 1;
+  transform: translateY(0);
+}
